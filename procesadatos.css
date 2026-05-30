@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    padding: 30px 20px;
+    min-height: 100vh;
+}
+
+.contenedor-plan {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contenedor-plan h1 {
+    font-family: 'Arial Black', Arial, sans-serif;
+    text-align: center;
+    font-size: 2.5em;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #d20a0a;
+    padding-bottom: 15px;
+}
+
+.tarjeta-estado {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-left: 6px solid #555;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.tarjeta-estado h2 {
+    font-size: 1.5em;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.tarjeta-estado .imc {
+    color: #aaa;
+    font-size: 1.1em;
+}
+
+.tarjeta-estado.estado-bajo    { border-left-color: #4a90d9; }
+.tarjeta-estado.estado-normal  { border-left-color: #2ecc71; }
+.tarjeta-estado.estado-sobre   { border-left-color: #e2b829; }
+.tarjeta-estado.estado-obeso   { border-left-color: #d20a0a; }
+
+.tarjeta-calorias {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-top: 4px solid #d20a0a;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 4px;
+}
+
+.tarjeta-calorias h2 {
+    color: #d20a0a;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+}
+
+.calorias-numero {
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 4em;
+    color: #fff;
+    margin: 10px 0;
+}
+
+.tarjeta-calorias .actividad {
+    color: #aaa;
+    font-size: 0.95em;
+    margin-top: 10px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 1.3em;
+    margin: 30px 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+}
+
+.rejilla-macros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tarjeta-macro {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-top: 4px solid #555;
+    padding: 25px 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.tarjeta-macro h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1em;
+    color: #aaa;
+    margin-bottom: 12px;
+}
+
+.tarjeta-macro .valor {
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 2.2em;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.tarjeta-macro p {
+    color: #888;
+    font-size: 0.85em;
+}
+
+.tarjeta-macro.proteinas { border-top-color: #d20a0a; }
+.tarjeta-macro.carbos    { border-top-color: #2ecc71; }
+.tarjeta-macro.grasas    { border-top-color: #e2b829; }
+
+.tips {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    padding: 20px 25px;
+    margin-bottom: 30px;
+    border-radius: 4px;
+}
+
+.tips h3 {
+    color: #d20a0a;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1em;
+    margin-bottom: 12px;
+}
+
+.tips ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tips li {
+    color: #ccc;
+    padding: 6px 0 6px 20px;
+    position: relative;
+    font-size: 0.95em;
+}
+
+.tips li:before {
+    content: "›";
+    color: #d20a0a;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.boton-entrar {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 16px;
+    background-color: #d20a0a;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.boton-entrar:hover {
+    background-color: #a00808;
+}
+
+@media (max-width: 600px) {
+    .rejilla-macros {
+        grid-template-columns: 1fr;
+    }
+    .contenedor-plan h1 {
+        font-size: 1.8em;
+        letter-spacing: 2px;
+    }
+    .calorias-numero {
+        font-size: 3em;
+    }
+}

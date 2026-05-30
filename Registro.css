@@ -1,0 +1,19 @@
+.caja-registro {
+    max-width: 600px;
+}
+
+.rejilla-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 20px;
+}
+
+.celda-completa {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 500px) {
+    .rejilla-form {
+        grid-template-columns: 1fr;
+    }
+}

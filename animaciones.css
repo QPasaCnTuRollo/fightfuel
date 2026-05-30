@@ -1,0 +1,272 @@
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecer-tarjeta {
+    from {
+        opacity: 0;
+        transform: scale(0.92) translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes deslizar-izquierda {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes sacudir {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.cabecera,
+.cabecera-admin {
+    animation: deslizar-izquierda 0.6s ease-out;
+}
+
+.contenedor-pagina,
+.contenedor-plan,
+.contenedor-admin,
+.caja-login,
+.caja-resultado {
+    animation: aparecer 0.6s ease-out;
+}
+
+.aviso-limite {
+    animation: sacudir 0.5s ease-in-out;
+}
+
+.tarjeta-alimento,
+.tarjeta-producto,
+.tarjeta-categoria,
+.tarjeta-estado,
+.tarjeta-calorias,
+.tarjeta-macro {
+    animation: aparecer-tarjeta 0.5s ease-out backwards;
+}
+
+.tarjeta-alimento:nth-child(1) { animation-delay: 0.05s; }
+.tarjeta-alimento:nth-child(2) { animation-delay: 0.10s; }
+.tarjeta-alimento:nth-child(3) { animation-delay: 0.15s; }
+.tarjeta-alimento:nth-child(4) { animation-delay: 0.20s; }
+.tarjeta-alimento:nth-child(5) { animation-delay: 0.25s; }
+.tarjeta-alimento:nth-child(6) { animation-delay: 0.30s; }
+.tarjeta-alimento:nth-child(7) { animation-delay: 0.35s; }
+.tarjeta-alimento:nth-child(8) { animation-delay: 0.40s; }
+
+.tarjeta-categoria:nth-child(1) { animation-delay: 0.10s; }
+.tarjeta-categoria:nth-child(2) { animation-delay: 0.20s; }
+.tarjeta-categoria:nth-child(3) { animation-delay: 0.30s; }
+.tarjeta-categoria:nth-child(4) { animation-delay: 0.40s; }
+
+.tarjeta-producto:nth-child(1) { animation-delay: 0.05s; }
+.tarjeta-producto:nth-child(2) { animation-delay: 0.10s; }
+.tarjeta-producto:nth-child(3) { animation-delay: 0.15s; }
+.tarjeta-producto:nth-child(4) { animation-delay: 0.20s; }
+.tarjeta-producto:nth-child(5) { animation-delay: 0.25s; }
+.tarjeta-producto:nth-child(6) { animation-delay: 0.30s; }
+
+.tarjeta-macro:nth-child(1) { animation-delay: 0.10s; }
+.tarjeta-macro:nth-child(2) { animation-delay: 0.20s; }
+.tarjeta-macro:nth-child(3) { animation-delay: 0.30s; }
+
+.tarjeta-alimento {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    cursor: pointer;
+}
+.tarjeta-alimento:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(210, 10, 10, 0.25);
+}
+
+.tarjeta-producto {
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+.imagen-producto img {
+    transition: transform 0.5s ease;
+}
+.tarjeta-producto:hover .imagen-producto img {
+    transform: scale(1.08);
+}
+
+.tarjeta-categoria {
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.4s ease;
+}
+.tarjeta-categoria:hover {
+    transform: scale(1.06) rotate(-1.5deg);
+    filter: brightness(1.25) contrast(1.05);
+}
+
+button,
+.boton-rojo,
+.boton-aceptar,
+.boton-entrar,
+.btn-anadir,
+.btn-anadir-prod,
+.btn-comprar,
+.btn-cancelar,
+.boton-principal,
+.boton-volver,
+.boton-salir {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.boton-rojo:hover,
+.boton-aceptar:hover,
+.boton-entrar:hover,
+.btn-comprar:hover,
+.boton-principal:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(210, 10, 10, 0.4);
+}
+
+.btn-anadir:hover,
+.btn-anadir-prod:hover {
+    transform: scale(1.05);
+}
+
+.logo-cabecera {
+    transition: transform 0.5s ease;
+}
+.logo-cabecera:hover {
+    transform: rotate(8deg) scale(1.08);
+}
+
+.foto-redonda {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.foto-redonda:hover {
+    box-shadow: 0 0 15px rgba(210, 10, 10, 0.7);
+}
+
+.barra-relleno {
+    transform-origin: left center;
+    animation: crecer-barra 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.3s backwards;
+}
+
+@keyframes crecer-barra {
+    from { transform: scaleX(0); }
+    to   { transform: scaleX(1); }
+}
+
+.seccion-proteinas .titulo-seccion {
+    border-left-color: #4a90d9;
+    color: #4a90d9;
+}
+
+.seccion-carbohidratos .titulo-seccion {
+    border-left-color: #2ecc71;
+    color: #2ecc71;
+}
+
+.seccion-grasas .titulo-seccion {
+    border-left-color: #e2b829;
+    color: #e2b829;
+}
+
+.seccion-alimentos {
+    margin-bottom: 35px;
+}
+
+.seccion-proteinas .tarjeta-alimento:hover {
+    border-color: #4a90d9;
+    box-shadow: 0 12px 25px rgba(74, 144, 217, 0.3);
+}
+
+.seccion-carbohidratos .tarjeta-alimento:hover {
+    border-color: #2ecc71;
+    box-shadow: 0 12px 25px rgba(46, 204, 113, 0.3);
+}
+
+.seccion-grasas .tarjeta-alimento:hover {
+    border-color: #e2b829;
+    box-shadow: 0 12px 25px rgba(226, 184, 41, 0.3);
+}
+
+.seccion-proteinas .btn-anadir {
+    color: #4a90d9;
+    border-color: #4a90d9;
+}
+.seccion-proteinas .btn-anadir:hover {
+    background-color: #4a90d9;
+    color: #fff;
+}
+
+.seccion-carbohidratos .btn-anadir {
+    color: #2ecc71;
+    border-color: #2ecc71;
+}
+.seccion-carbohidratos .btn-anadir:hover {
+    background-color: #2ecc71;
+    color: #fff;
+}
+
+.seccion-grasas .btn-anadir {
+    color: #e2b829;
+    border-color: #e2b829;
+}
+.seccion-grasas .btn-anadir:hover {
+    background-color: #e2b829;
+    color: #fff;
+}
+
+.aviso-exito {
+    animation: aparecer 0.5s ease-out;
+    background-color: #0a4a0a;
+    color: #fff;
+    border: 1px solid #2ecc71;
+    border-left: 5px solid #2ecc71;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+
+input, select, textarea {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(210, 10, 10, 0.3);
+}
+
+.btn-nav {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-nav:hover {
+    transform: translateY(-1px);
+}
+
+.modal {
+    animation: aparecer 0.3s ease-out;
+}
+
+.modal-caja {
+    animation: aparecer-tarjeta 0.4s ease-out;
+}

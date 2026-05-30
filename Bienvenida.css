@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial Black', Arial, sans-serif;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background: #000 url('FondoBienvenida.gif') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+.capa-oscura {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.contenido {
+    position: relative;
+    z-index: 2;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.contenido h1 {
+    font-size: 4em;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    margin-bottom: 20px;
+}
+
+.separador {
+    width: 250px;
+    height: 3px;
+    background-color: #d20a0a;
+    margin: 10px auto 25px auto;
+}
+
+.contenido h2 {
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: normal;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.boton-entrar {
+    display: inline-block;
+    padding: 20px 60px;
+    background-color: #d20a0a;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border: 2px solid #fff;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.boton-entrar:hover {
+    background-color: #fff;
+    color: #d20a0a;
+}
+
+.frase-inferior {
+    margin-top: 40px;
+    font-size: 1em;
+    letter-spacing: 2px;
+    color: #ddd;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+@media (max-width: 600px) {
+    .contenido h1 {
+        font-size: 2.2em;
+        letter-spacing: 3px;
+    }
+    .contenido h2 {
+        font-size: 1.2em;
+    }
+    .boton-entrar {
+        padding: 15px 40px;
+        font-size: 1.1em;
+    }
+}
